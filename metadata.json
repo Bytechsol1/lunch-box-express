@@ -1,0 +1,8 @@
+
+{
+  "name": "Lunch Box Express | Fresh Sandwiches & Corporate Catering | Birmingham, AL",
+  "description": "Birmingham's favorite downtown deli. Fresh sandwiches, crisp salads, and professional boxed lunch catering for your office or event.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
